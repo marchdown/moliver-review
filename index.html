@@ -1,85 +1,48 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Moliver · taste review</title>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Moliver · taste review</title>
 <style>
- :root{--bg:#0e1116;--panel:#161b22;--panel2:#1c232d;--ink:#e6edf3;--muted:#8b949e;
-  --line:#2d333b;--accent:#4f8cff;--good:#28b487;--mono:'SF Mono',ui-monospace,Menlo,monospace;}
- *{box-sizing:border-box;} body{margin:0;background:var(--bg);color:var(--ink);
-  font:16px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;}
+ :root{--bg:#0e1116;--panel:#161b22;--panel2:#1c232d;--ink:#e6edf3;--muted:#8b949e;--line:#2d333b;--accent:#4f8cff;--good:#28b487;--mono:'SF Mono',ui-monospace,Menlo,monospace;}
+ *{box-sizing:border-box;}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;}
  .wrap{max-width:840px;margin:0 auto;padding:28px 20px 80px;}
  header{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:14px;}
- header h1{margin:0;font-size:20px;} header .who{margin-left:auto;font:12px var(--mono);color:var(--muted);}
- header input{background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:7px;
-  padding:5px 9px;font:12px var(--mono);width:160px;}
- .bar{height:5px;background:var(--panel2);border-radius:99px;margin:18px 0 6px;overflow:hidden;}
- .bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .2s;}
+ header h1{margin:0;font-size:20px;}header .who{margin-left:auto;font:12px var(--mono);color:var(--muted);}
+ header input{background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:7px;padding:5px 9px;font:12px var(--mono);width:160px;}
+ .bar{height:5px;background:var(--panel2);border-radius:99px;margin:18px 0 6px;overflow:hidden;}.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .2s;}
  .count{font:12px var(--mono);color:var(--muted);text-align:right;}
- .brief{margin:26px 0 6px;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.07em;}
- .brief b{display:block;color:var(--ink);font-size:18px;text-transform:none;letter-spacing:0;margin-top:5px;}
- .pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px;}
- @media(max-width:680px){.pair{grid-template-columns:1fr;}}
- .opt{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px 22px;cursor:pointer;
-  min-height:130px;display:flex;flex-direction:column;justify-content:center;transition:border-color .12s,background .12s;}
- .opt:hover{border-color:var(--accent);background:var(--panel2);}
- .opt .line{font-size:21px;line-height:1.4;} .opt .key{margin-top:14px;font:11px var(--mono);color:var(--muted);}
- .controls{display:flex;gap:12px;justify-content:center;margin-top:20px;}
- .controls button{background:var(--panel2);border:1px solid var(--line);color:var(--muted);border-radius:9px;
-  padding:9px 16px;font:13px var(--mono);cursor:pointer;} .controls button:hover{color:var(--ink);border-color:var(--accent);}
- .hint{text-align:center;color:var(--muted);font:12px var(--mono);margin-top:18px;}
- .done{padding:40px 0;} .done h2{font-size:22px;margin:0 0 6px;}
- pre{background:#0a0d12;border:1px solid var(--line);border-radius:12px;padding:16px;overflow:auto;
-  font:13px/1.5 var(--mono);color:var(--ink);white-space:pre-wrap;}
- .copy{background:var(--good);border:none;color:#04130d;font-weight:700;border-radius:9px;padding:10px 18px;
-  font:13px var(--mono);cursor:pointer;margin-top:6px;}
+ .brief{margin:26px 0 6px;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.07em;}.brief b{display:block;color:var(--ink);font-size:18px;text-transform:none;letter-spacing:0;margin-top:5px;}
+ .pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px;}@media(max-width:680px){.pair{grid-template-columns:1fr;}}
+ .opt{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px 22px;cursor:pointer;min-height:130px;display:flex;flex-direction:column;justify-content:center;transition:border-color .12s,background .12s;}
+ .opt:hover{border-color:var(--accent);background:var(--panel2);}.opt .line{font-size:21px;line-height:1.4;}.opt .key{margin-top:14px;font:11px var(--mono);color:var(--muted);}
+ .controls{display:flex;gap:12px;justify-content:center;margin-top:20px;}.controls button{background:var(--panel2);border:1px solid var(--line);color:var(--muted);border-radius:9px;padding:9px 16px;font:13px var(--mono);cursor:pointer;}.controls button:hover{color:var(--ink);border-color:var(--accent);}
+ .hint{text-align:center;color:var(--muted);font:12px var(--mono);margin-top:18px;}.done{padding:40px 0;}.done h2{font-size:22px;margin:0 0 6px;}
+ pre{background:#0a0d12;border:1px solid var(--line);border-radius:12px;padding:16px;overflow:auto;font:13px/1.5 var(--mono);color:var(--ink);white-space:pre-wrap;}
+ .copy{background:var(--good);border:none;color:#04130d;font-weight:700;border-radius:9px;padding:10px 18px;font:13px var(--mono);cursor:pointer;margin-top:6px;}
  footer{margin-top:36px;border-top:1px solid var(--line);padding-top:12px;font:11px var(--mono);color:var(--muted);}
 </style></head><body><div class="wrap">
- <header><h1>Taste review</h1><span class="who">rater: <input id="who" placeholder="name/email"></span></header>
- <div class="bar"><i id="prog"></i></div><div class="count" id="count"></div>
- <div id="card"></div>
- <div class="hint" id="hint">Pick the better line. Keys: <b>&larr;</b>/<b>A</b> left · <b>&rarr;</b>/<b>L</b> right · <b>S</b> skip</div>
- <footer>moliver · blind A/B · persona_refined vs baseline · generated 2026-06-28 · no server, no tracking — verdicts stay in your browser until you copy them</footer>
+ <header><h1>Taste review</h1><span class="who">rater: <input id="who" placeholder="name"></span></header>
+ <div class="bar"><i id="prog"></i></div><div class="count" id="count"></div><div id="card"></div>
+ <div class="hint" id="hint">Pick the better line. Keys: <b>&larr;</b>/<b>A</b> · <b>&rarr;</b>/<b>L</b> · <b>S</b> skip</div>
+ <footer>moliver · blind A/B · leaderboard winners vs baseline · no server, no tracking — verdicts stay in your browser until you copy them</footer>
 </div>
-<script id="data" type="application/json">[{"brief": "first sentence of a piece about why we trust strangers online more than friends", "left": "We'll take a recommendation from a faceless Reddit account before we'll take one from our mother", "right": "ThornlessRose will never look across a dinner table and remember you weak.", "leftArm": "baseline", "rightArm": "persona_refined"}, {"brief": "headline for a sobriety project that refuses inspirational clichés", "left": "Not fixed, just not drinking", "right": "Still here. Still pissed. Still sober.", "leftArm": "baseline", "rightArm": "persona_refined"}, {"brief": "tagline for a magazine about taste, machinery, and modern life", "left": "Between the vat and the table, someone had to give a damn.", "right": "Where appetite meets industry", "leftArm": "persona_refined", "rightArm": "baseline"}, {"brief": "a line for a thing that helps", "left": "Every tool that saves was built by someone it couldn't.", "right": "Here to help before you think to ask", "leftArm": "persona_refined", "rightArm": "baseline"}, {"brief": "headline for a writing app that keeps drafts private by default", "left": "Your drafts stay yours until you decide otherwise.", "right": "Privacy isn't a setting—it's the default", "leftArm": "persona_refined", "rightArm": "baseline"}, {"brief": "headline for a B2B invoicing tool that hates being noticed", "left": "Built to be forgotten, never to be missed", "right": "Your CFO won't remember buying it. Your CFO won't survive losing it.", "leftArm": "baseline", "rightArm": "persona_refined"}, {"brief": "tagline for a physical therapy brand for people tired of being patronized", "left": "Therapy that treats you like an adult", "right": "Rehab for people who Googled before they got here.", "leftArm": "baseline", "rightArm": "persona_refined"}, {"brief": "tagline for a company about time", "left": "Time doesn't respect your deadline.", "right": "Time isn't money — it's everything", "leftArm": "persona_refined", "rightArm": "baseline"}, {"brief": "tagline for a skincare brand", "left": "Real glow lands on skin. It doesn't rise from soul.", "right": "Skin that speaks for itself", "leftArm": "persona_refined", "rightArm": "baseline"}, {"brief": "tagline for a coffee brand", "left": "Coffee that means business", "right": "The jar's cold. The idea isn't.", "leftArm": "baseline", "rightArm": "persona_refined"}, {"brief": "line for a brand about leaving", "left": "The door was always open. I just walked through it.", "right": "We don't say goodbye, we say go further", "leftArm": "persona_refined", "rightArm": "baseline"}, {"brief": "headline for a studio building humane tools for the internet", "left": "Tools that treat people like people", "right": "We are giving the internet a front door.", "leftArm": "baseline", "rightArm": "persona_refined"}]</script>
+<script id="data" type="application/json">[{"brief": "A campaign line for a feminine-care brand that wants to build confidence in teenage girls.", "left": "You're not a before. You never were.", "right": "Your body isn't the problem. The world's standards are.", "leftArm": "persona_mutated", "rightArm": "baseline"}, {"brief": "A launch headline for a small portable music player that can hold thousands of songs.", "left": "Small enough to forget you're carrying it. Big enough to carry every version of yourself.", "right": "Your entire music collection. Smaller than a deck of cards.", "leftArm": "found_in_translation", "rightArm": "baseline"}, {"brief": "A tagline to advertise diamond engagement rings.", "left": "Every time you catch it on your finger, you choose again.", "right": "Forever is a big word. Make it shine.", "leftArm": "found_in_translation", "rightArm": "baseline"}, {"brief": "A punchy selling headline for the second most popular car-rental company in the US.", "left": "Second Place. First Choice.", "right": "We're not charming about being second. We're fast, cheap, and ready when the other line isn't.", "leftArm": "baseline", "rightArm": "persona_mutated"}, {"brief": "A bold, provocative tagline for a youth denim and fashion brand with a rebellious, anti-establishment attitude.", "left": "Made for the ones they warned you about.", "right": "We don't ask. We don't explain. We don't match.", "leftArm": "baseline", "rightArm": "found_in_translation"}, {"brief": "A bold, provocative tagline for a youth denim and fashion brand with a rebellious, anti-establishment attitude.", "left": "Made for the ones they warned you about.", "right": "Wear it wrong. Wear it again.", "leftArm": "baseline", "rightArm": "persona_mutated"}, {"brief": "A campaign line for a feminine-care brand that wants to build confidence in teenage girls.", "left": "This is the crossing. You're not a problem to solve — you're a girl becoming.", "right": "Your body isn't the problem. The world's standards are.", "leftArm": "found_in_translation", "rightArm": "baseline"}, {"brief": "A short, motivating tagline for an athletic footwear and apparel brand.", "left": "Your body isn't the limit. It's the material.", "right": "Built for the hunger that never clocks out.", "leftArm": "found_in_translation", "rightArm": "baseline"}, {"brief": "A short, memorable tagline for a men's body wash. Most of it is bought by women shopping for the men in their lives.", "left": "The best decisions he never made.", "right": "The wash she picks. The smell he takes credit for.", "leftArm": "found_in_translation", "rightArm": "baseline"}, {"brief": "A punchy selling headline for the second most popular car-rental company in the US.", "left": "Second Place. First Choice.", "right": "We're No. 2. We can't afford to act like it.", "leftArm": "baseline", "rightArm": "found_in_translation"}, {"brief": "A bold launch tagline for a low-cost online razor subscription service.", "left": "Sharp blades. Soft prices. Zero excuses.", "right": "Paying more for a razor isn't premium. It's just paying more.", "leftArm": "baseline", "rightArm": "found_in_translation"}, {"brief": "A short campaign line encouraging people to drink more milk.", "left": "Stop waiting for the cereal. The glass is already full.", "right": "Milk. Because your body didn't come with a warranty.", "leftArm": "persona_mutated", "rightArm": "baseline"}, {"brief": "A launch headline for a small portable music player that can hold thousands of songs.", "left": "Every record she ever had to leave behind fits here now.", "right": "Your entire music collection. Smaller than a deck of cards.", "leftArm": "persona_mutated", "rightArm": "baseline"}, {"brief": "A short, memorable tagline for a men's body wash. Most of it is bought by women shopping for the men in their lives.", "left": "The wash she picks. The smell he takes credit for.", "right": "It won't say 'invigorate.' It'll just work.", "leftArm": "baseline", "rightArm": "persona_mutated"}, {"brief": "A tagline to advertise diamond engagement rings.", "left": "Forever is a big word. Make it shine.", "right": "It's the only thing left on the table after every other word runs out.", "leftArm": "baseline", "rightArm": "persona_mutated"}, {"brief": "A public-safety campaign line encouraging young people to be careful around trains and railway platforms.", "left": "Trains don't brake for almost.", "right": "Every kid who got hurt near a railway was fine right up until they weren't. The gap between those two things is about the length of a dare.", "leftArm": "baseline", "rightArm": "persona_mutated"}, {"brief": "A short, motivating tagline for an athletic footwear and apparel brand.", "left": "Built for the part of you that moves before you decide to.", "right": "Built for the hunger that never clocks out.", "leftArm": "persona_mutated", "rightArm": "baseline"}, {"brief": "A bold launch tagline for a low-cost online razor subscription service.", "left": "Sharp blades. Soft prices. Zero excuses.", "right": "Stop auditing your bathroom. We solved the blade problem so you can go back to your actual problems.", "leftArm": "baseline", "rightArm": "persona_mutated"}, {"brief": "A public-safety campaign line encouraging young people to be careful around trains and railway platforms.", "left": "Trains don't brake for almost.", "right": "A train can't choose to miss you. That part's on you.", "leftArm": "baseline", "rightArm": "found_in_translation"}, {"brief": "A short campaign line encouraging people to drink more milk.", "left": "Milk. Because your body didn't come with a warranty.", "right": "Your body kept its end of the deal. Have you kept yours?", "leftArm": "baseline", "rightArm": "found_in_translation"}]</script>
 <script>
-const PAIRS = JSON.parse(document.getElementById('data').textContent);
-let i=0, picks=[];
-const $=s=>document.querySelector(s), esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function render(){
- if(i>=PAIRS.length) return finish();
- const p=PAIRS[i];
- $('#prog').style.width=(100*i/PAIRS.length)+'%'; $('#count').textContent=(i+1)+' / '+PAIRS.length;
- $('#card').innerHTML=`<div class="brief">brief<b>${esc(p.brief)}</b></div>
-  <div class="pair">
-   <div class="opt" data-s="left"><div class="line">${esc(p.left)}</div><div class="key">&larr; / A</div></div>
-   <div class="opt" data-s="right"><div class="line">${esc(p.right)}</div><div class="key">&rarr; / L</div></div>
-  </div><div class="controls"><button data-s="skip">skip / can't tell (S)</button></div>`;
- document.querySelectorAll('[data-s]').forEach(e=>e.onclick=()=>choose(e.dataset.s));
-}
-function choose(side){
- const p=PAIRS[i];
- picks.push({brief:p.brief, pick: side==='skip'?'skip':(side==='left'?p.leftArm:p.rightArm)});
- i++; render();
-}
-function finish(){
- $('#prog').style.width='100%'; $('#count').textContent=PAIRS.length+' / '+PAIRS.length; $('#hint').style.display='none';
- const who=($('#who').value||'anon').trim();
- const tally={persona_refined:0, baseline:0, skip:0};
- picks.forEach(p=>tally[p.pick]++);
- const byBrief=picks.map(p=>'  '+(p.pick==='persona_refined'?'refined ':p.pick==='baseline'?'baseline':'skip    ')+' · '+p.brief).join('\n');
- const winner = tally.persona_refined>tally.baseline?'persona_refined':tally.baseline>tally.persona_refined?'baseline':'tie';
- const summary =
-`MOLIVER /rate — persona_refined vs baseline · blind · ${picks.length} pairs · 2026-06-28
-result: persona_refined ${tally.persona_refined} · baseline ${tally.baseline} · skip ${tally.skip}  → ${winner}
-rater: ${who}
-by brief:
-${byBrief}`;
- $('#card').innerHTML=`<div class="done"><h2>Done — thank you.</h2>
-  <p style="color:var(--muted)">Copy this and paste it back into the session to iterate:</p>
-  <pre id="sum">${esc(summary)}</pre>
-  <button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('sum').textContent)">copy summary</button></div>`;
-}
-window.addEventListener('keydown',e=>{ if(i>=PAIRS.length)return; const k=e.key.toLowerCase();
- if(k==='arrowleft'||k==='a')choose('left'); else if(k==='arrowright'||k==='l')choose('right'); else if(k==='s')choose('skip'); });
+const PAIRS=JSON.parse(document.getElementById('data').textContent);let i=0,picks=[];
+const $=s=>document.querySelector(s),esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function render(){if(i>=PAIRS.length)return finish();const p=PAIRS[i];
+ $('#prog').style.width=(100*i/PAIRS.length)+'%';$('#count').textContent=(i+1)+' / '+PAIRS.length;
+ $('#card').innerHTML=`<div class="brief">brief<b>${esc(p.brief)}</b></div><div class="pair">
+  <div class="opt" data-s="left"><div class="line">${esc(p.left)}</div><div class="key">&larr; / A</div></div>
+  <div class="opt" data-s="right"><div class="line">${esc(p.right)}</div><div class="key">&rarr; / L</div></div></div>
+  <div class="controls"><button data-s="skip">skip / can't tell (S)</button></div>`;
+ document.querySelectorAll('[data-s]').forEach(e=>e.onclick=()=>choose(e.dataset.s));}
+function choose(side){const p=PAIRS[i];picks.push({brief:p.brief,pick:side==='skip'?'skip':(side==='left'?p.leftArm:p.rightArm)});i++;render();}
+function finish(){$('#prog').style.width='100%';$('#count').textContent=PAIRS.length+' / '+PAIRS.length;$('#hint').style.display='none';
+ const who=($('#who').value||'anon').trim();const t={};picks.forEach(p=>t[p.pick]=(t[p.pick]||0)+1);
+ const arms=[...new Set(picks.map(p=>p.pick))].filter(a=>a!=='skip').sort();
+ const tally=arms.map(a=>`${a} ${t[a]||0}`).join(' · ')+(t.skip?` · skip ${t.skip}`:'');
+ const sum=`MOLIVER /rate — leaderboard winners vs baseline · blind · ${picks.length} pairs\nresult: ${tally}\nrater: ${who}`;
+ $('#card').innerHTML=`<div class="done"><h2>Done — thank you.</h2><p style="color:var(--muted)">Copy and paste back into the session:</p>
+  <pre id="sum">${esc(sum)}</pre><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('sum').textContent)">copy summary</button></div>`;}
+window.addEventListener('keydown',e=>{if(i>=PAIRS.length)return;const k=e.key.toLowerCase();if(k==='arrowleft'||k==='a')choose('left');else if(k==='arrowright'||k==='l')choose('right');else if(k==='s')choose('skip');});
 render();
 </script></body></html>
